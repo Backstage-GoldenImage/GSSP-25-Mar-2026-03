@@ -1,0 +1,40 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: GSSP-25-Mar-2026-03
+  description: Node app that displays time - named GSSP-25-Mar-2026-03
+  annotations:
+    github.com/project-slug: Backstage-GoldenImage/GSSP-25-Mar-2026-03
+    backstage.io/techdocs-ref: dir:.
+    jenkins.io/job-full-name: Backstage_GoldenImage/GSSP-25-Mar-2026-03/main
+    argocd/app-name: gssp-25-mar-2026-03
+    backstage.io/kubernetes-id: GSSP-25-Mar-2026-03
+    backstage.io/kubernetes-namespace: default
+
+spec:
+  type: service
+  owner: development
+  lifecycle: experimental
+
+
+# apiVersion: backstage.io/v1alpha1
+# kind: Component
+
+# metadata:
+#   name: GSSP-25-Mar-2026-03
+#   description: Multi-language service GSSP-25-Mar-2026-03
+
+#   annotations:
+#     github.com/project-slug: Backstage-GoldenImage/GSSP-25-Mar-2026-03
+#     backstage.io/techdocs-ref: dir:.
+
+#     jenkins.io/job-full-name: GSSP-25-Mar-2026-03
+#     argocd/app-name: GSSP-25-Mar-2026-03
+
+#     backstage.io/kubernetes-id: GSSP-25-Mar-2026-03
+#     backstage.io/kubernetes-namespace: default
+
+# spec:
+#   type: service
+#   owner: development
+#   lifecycle: experimental
